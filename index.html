@@ -274,6 +274,86 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
   .compare td::before{content:attr(data-l);display:block;font-size:10.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-3);margin-bottom:2px}
   .compare thead th::before{display:none}
 }
+
+/* ── free preview (teaser) ── */
+.preview{background:var(--surface)}
+.pv-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:start}
+.pv-card{border:1px solid var(--border);border-radius:16px;background:var(--bg);padding:22px 22px 20px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.pv-card h3{font-size:19px;letter-spacing:-.015em;margin-bottom:4px}
+.pv-sub{font-size:13px;color:var(--ink-3);margin:0 0 14px;line-height:1.5}
+.pv-tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:var(--green-bg);border:1px solid var(--green-bd);border-radius:999px;padding:3px 9px;margin-bottom:10px}
+.pv-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.pv-table th,.pv-table td{padding:10px 10px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+.pv-table thead th{font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);background:var(--surface);font-weight:700}
+.pv-table th:first-child,.pv-table td:first-child{text-align:left;white-space:normal}
+.pv-table .spec{font-weight:600}
+.pv-table .spec small{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3)}
+.pv-table td.kr{background:var(--accent-soft);font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-weight:700}
+.pv-table td.kr small{display:block;font-weight:500;font-size:11px;color:var(--ink-2)}
+.pv-table td.usd{font-family:var(--font-mono);font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.pv-table td.save{font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-weight:700;color:var(--green)}
+.pv-more{font-size:12.5px;color:var(--ink-3);margin:10px 0 0;line-height:1.55}
+.pv-more b{color:var(--ink-2)}
+.pv-au-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.pv-au-row label{font-size:11.5px;font-weight:700;letter-spacing:.02em;color:var(--ink-2);display:block;margin-bottom:4px}
+.pv-au-row input{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--border-2);border-radius:10px;font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-size:17px;font-weight:700;background:var(--surface);outline:none}
+.pv-au-row input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);background:var(--bg)}
+.pv-au-res{border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:14px}
+.pv-au-res.fair{background:var(--green-bg);border-color:var(--green-bd)}
+.pv-au-res.padded{background:#FFEDD5;border-color:#FDBA74}
+.pv-au-res.over{background:#FEE2E2;border-color:#FCA5A5}
+.pv-au-res.cheap{background:#FEF3C7;border-color:#FCD34D}
+.pv-au-k{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3)}
+.pv-au-t{font-size:18px;font-weight:700;line-height:1.25;letter-spacing:-.015em;margin:2px 0 4px}
+.pv-au-s{font-size:13px;line-height:1.5;color:var(--ink-2)}
+.pv-au-lines{display:grid;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid rgba(15,23,42,.12);font-size:13px}
+.pv-au-line{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:baseline}
+.pv-au-line .amt{display:inline-flex;gap:8px;align-items:baseline;justify-content:flex-end;flex-wrap:wrap}
+.pv-au-line .amt b{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.pv-au-line .stat{font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:2px 7px;border-radius:999px;border:1px solid var(--border);white-space:nowrap}
+.pv-au-line .stat.ok{color:var(--green);background:var(--green-bg);border-color:var(--green-bd)}
+.pv-au-line .stat.over{color:#991B1B;background:#FEE2E2;border-color:#FCA5A5}
+.pv-au-line .stat.high{color:#9A3412;background:#FFEDD5;border-color:#FDBA74}
+.pv-au-line .note{grid-column:1 / -1;font-size:12px;line-height:1.45;color:var(--ink-2)}
+.pv-au-line.total{margin-top:6px;padding-top:8px;border-top:1px solid rgba(15,23,42,.12);font-weight:700}
+.pv-au-flag{margin-top:10px;font-size:12.5px;line-height:1.5;color:#991B1B;background:#FEE2E2;border:1px solid #FCA5A5;border-radius:10px;padding:9px 11px}
+.pv-au-flag.info{color:var(--green);background:var(--green-bg);border-color:var(--green-bd)}
+.pv-au-target{margin-top:10px;font-size:13px;line-height:1.5;color:var(--ink)}
+.pv-au-target b{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.pv-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.pv-mini{min-height:38px;padding:7px 12px;font-size:12.5px;border-radius:9px;border:1px solid var(--border-2);background:var(--bg);font-weight:600;color:var(--ink-2)}
+.pv-mini:hover{border-color:var(--accent);color:var(--accent-ink)}
+.pv-locked{position:relative;margin-top:20px;border:1px solid var(--border);border-radius:16px;background:var(--bg);overflow:hidden}
+.pv-locked-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.pv-lockcol{padding:18px 18px 20px;border-right:1px solid var(--border);min-height:170px}
+.pv-lockcol:last-child{border-right:0}
+.pv-lockcol h4{font-size:14px;letter-spacing:-.01em;margin:0 0 8px}
+.pv-lockcol .blur{filter:blur(5px);opacity:.62;user-select:none;-webkit-user-select:none;pointer-events:none;font-size:12.5px;line-height:1.7;color:var(--ink-2);font-family:var(--font-mono)}
+.pv-lockcol .blur b{display:block;color:var(--ink);font-weight:700}
+.pv-veil{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--border)}
+.pv-veil .vt{font-size:14px;font-weight:700;letter-spacing:-.01em}
+.pv-veil .vs{font-size:12.5px;color:var(--ink-2);line-height:1.5;display:block;margin-top:2px}
+.pv-veil .lock{font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--accent-ink);text-transform:uppercase}
+/* locked table rows */
+.lockwrap{position:relative}
+.ptable tbody.locked-rows{filter:blur(5px);opacity:.72;user-select:none;-webkit-user-select:none;pointer-events:none}
+.lockveil{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.94) 36%,rgba(255,255,255,.98) 100%);border-radius:0 0 14px 14px}
+.lockveil .lv-t{font-size:14px;font-weight:700;letter-spacing:-.01em;max-width:30em}
+.lockveil .lv-s{font-size:12.5px;color:var(--ink-2);line-height:1.5;display:block;margin-top:2px}
+.sp-link{display:block;transition:border-color .15s ease,transform .15s ease}
+.sp-link:hover{border-color:var(--accent);transform:translateY(-1px)}
+.sp-link .go{display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-ink)}
+@media (max-width:960px){
+  .pv-grid{grid-template-columns:1fr}
+  .pv-locked-grid{grid-template-columns:1fr}
+  .pv-lockcol{border-right:0;border-bottom:1px solid var(--border);min-height:0}
+  .pv-lockcol:last-child{border-bottom:0}
+}
+@media (max-width:640px){
+  .lockveil{position:static;background:var(--surface);border-top:1px solid var(--border);border-radius:0}
+  .pv-veil{padding:14px 16px}
+  .pv-veil .btn{width:100%}
+}
 </style>
 </head>
 <body>
@@ -287,6 +367,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
     <nav class="topnav" aria-label="Sections">
       <a href="#why">Why</a>
       <a href="#inside">What's inside</a>
+      <a href="#preview">Free preview</a>
       <a href="#prices">Prices</a>
       <a href="#worth">Worth it?</a>
       <a href="#look">Screens</a>
@@ -453,6 +534,71 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
   </div>
 </section>
 
+<section id="preview" class="preview">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="k">Free preview · no sign-up</p>
+      <h2>Try two rows and one quote autopsy for free.</h2>
+      <p>The price index and the quote autopsy are the two tools the pass is built on. Here is a working slice of both — two real rows from the Korean lens index and one 2026 quote dissected line by line. The rest of the index, the timing board, the counter scripts and the pickup check stay in the pass.</p>
+    </div>
+    <div class="pv-grid">
+      <div class="pv-card">
+        <span class="pv-tag">Free · 2 of 15 specs</span>
+        <h3>Korean lens prices, two rows</h3>
+        <p class="pv-sub">Korean median for one single-vision pair, VAT included — checked 18 Dec 2026. The pass holds 15 specs with the local range, the caution line and US · EU · JP benchmarks.</p>
+        <table class="pv-table">
+          <thead><tr><th scope="col">Lens per pair</th><th scope="col">Seoul median</th><th scope="col">US</th><th scope="col">Below US</th></tr></thead>
+          <tbody>
+            <tr><td class="spec">1.56 single vision<small>Korean house lens</small></td><td class="kr">₩25,000<small>US$19</small></td><td class="usd">US$60</td><td class="save">−63%</td></tr>
+            <tr><td class="spec">1.74 single vision<small>“3-step” high-index</small></td><td class="kr">₩130,000<small>US$96</small></td><td class="usd">US$255</td><td class="save">−52%</td></tr>
+          </tbody>
+        </table>
+        <p class="pv-more">2 of 15 specs are free here. <b>1.60 · 1.67 · blue-light · photochromic · progressives · frames · pair baskets</b> are in the Pass — the rest of the table below is locked.</p>
+      </div>
+      <div class="pv-card">
+        <span class="pv-tag">Free · quote autopsy sample</span>
+        <h3>Dissect the ₩150,000 chain quote</h3>
+        <p class="pv-sub">A reported 2026 chain build-up: frame ₩39,000 + 1.67 single vision ₩90,000 + a blue-light add-on ₩20,000. Edit any number — the same checks the pass runs light up.</p>
+        <div class="pv-au-row">
+          <div><label for="pvFrame">Frame · chain tier (₩)</label><input id="pvFrame" type="text" inputmode="numeric" value="39000" autocomplete="off"></div>
+          <div><label for="pvLens">Lens · 1.67 single vision (₩)</label><input id="pvLens" type="text" inputmode="numeric" value="90000" autocomplete="off"></div>
+        </div>
+        <div class="pv-au-row" style="grid-template-columns:1fr">
+          <div><label for="pvExtra">Extra line · blue-light add-on (₩)</label><input id="pvExtra" type="text" inputmode="numeric" value="20000" autocomplete="off"></div>
+        </div>
+        <div class="pv-au-res" id="pvAuRes" aria-live="polite"></div>
+        <div class="pv-actions">
+          <button class="pv-mini" id="pvReset" type="button">Reset to the ₩150,000 example</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="pv-locked" aria-label="Locked parts of the pass">
+      <div class="pv-locked-grid">
+        <div class="pv-lockcol">
+          <h4>🔒 Same-day timing board</h4>
+          <div class="blur" aria-hidden="true"><b>Namdaemun · Hoehyeon</b>open days · closing time · cut-off<br><b>Myeongdong · Euljiro-ipgu</b>open days · closing time · cut-off<br><b>Hongdae · Seongsu · Sinsa</b>live “right now” line · Sunday closures<br><b>1.74 · photochromic · progressive</b>ordered in 1–5 days</div>
+        </div>
+        <div class="pv-lockcol">
+          <h4>🔒 10 counter scripts (Korean)</h4>
+          <div class="blur" aria-hidden="true"><b>01 · Quote above the median</b>Korean line · romanisation · “you may hear”<br><b>02 · The 1.74 upsell</b>Korean line · romanisation · tone note<br><b>03 · A fee that should be included</b>Korean line · romanisation · reply<br><b>04 · Lock total &amp; pickup</b>+ 16 phrases · 7 traps</div>
+        </div>
+        <div class="pv-lockcol">
+          <h4>🔒 Lens-envelope 5-point check</h4>
+          <div class="blur" aria-hidden="true"><b>1 · Brand</b>as printed on the envelope<br><b>2 · Index</b>as ordered<br><b>3 · SPH / CYL</b>against your Rx card<br><b>4 · Quantity</b>2 pcs<br><b>5 · Lot number</b>+ Korean mismatch line at pickup</div>
+        </div>
+      </div>
+      <div class="pv-veil">
+        <div>
+          <div class="vt">🔒 The full pass unlocks all 15 specs, the timing board, 10 scripts, the envelope check and four district maps.</div>
+          <span class="vs">One-time $15 · offline single file · EN · 日本語 · 中文 · ไทย · no account.</span>
+        </div>
+        <button class="btn primary" data-buy="pass" type="button">🔒 Unlock Full Pass · $15</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="prices">
   <div class="wrap">
     <div class="sec-head">
@@ -460,7 +606,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
       <h2>What the same lens costs here and at home.</h2>
       <p>Korean medians from Davich Market’s 2026 price list, Namdaemun and neighbourhood shop reports, checked on 18 December 2026 — beside published US, European and Japanese retail prices for the same index.</p>
     </div>
-    <div class="table-scroll">
+    <div class="table-scroll lockwrap">
       <table class="ptable">
         <thead>
           <tr>
@@ -473,10 +619,12 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
           </tr>
         </thead>
         <tbody>
-          <tr><td class="spec">1.56 single vision<small>Korean house lens</small></td><td class="kr">₩25,000<small>US$19</small></td><td class="usd">US$60</td><td class="usd">US$55</td><td class="usd">US$37</td><td class="save">−63%</td></tr>
+          <tr><td class="spec">1.56 single vision<small>Korean house lens · free preview</small></td><td class="kr">₩25,000<small>US$19</small></td><td class="usd">US$60</td><td class="usd">US$55</td><td class="usd">US$37</td><td class="save">−63%</td></tr>
+          <tr><td class="spec">1.74 single vision<small>“3-step” · free preview</small></td><td class="kr">₩130,000<small>US$96</small></td><td class="usd">US$255</td><td class="usd">US$270</td><td class="usd">US$71</td><td class="save">−52%</td></tr>
+        </tbody>
+        <tbody class="locked-rows" aria-hidden="true">
           <tr><td class="spec">1.60 single vision<small>everyday index</small></td><td class="kr">₩50,000<small>US$37</small></td><td class="usd">US$95</td><td class="usd">US$90</td><td class="usd">US$37</td><td class="save">−50%</td></tr>
           <tr><td class="spec">1.67 single vision<small>“2-step”</small></td><td class="kr">₩80,000<small>US$59</small></td><td class="usd">US$155</td><td class="usd">US$140</td><td class="usd">US$57</td><td class="save">−49%</td></tr>
-          <tr><td class="spec">1.74 single vision<small>“3-step”</small></td><td class="kr">₩130,000<small>US$96</small></td><td class="usd">US$255</td><td class="usd">US$270</td><td class="usd">US$71</td><td class="save">−52%</td></tr>
           <tr><td class="spec">Blue-light filter<small>add-on</small></td><td class="kr">₩20,000<small>US$15</small></td><td class="usd">US$50</td><td class="usd">US$45</td><td class="usd">US$20</td><td class="save">−61%</td></tr>
           <tr><td class="spec">Photochromic<small>light-adaptive</small></td><td class="kr">₩90,000<small>US$67</small></td><td class="usd">US$125</td><td class="usd">US$110</td><td class="usd">US$65</td><td class="save">−33%</td></tr>
           <tr><td class="spec">Progressive<small>entry / house</small></td><td class="kr">₩100,000<small>US$74</small></td><td class="usd">US$345</td><td class="usd">US$410</td><td class="usd">US$71</td><td class="save">−73%</td></tr>
@@ -484,6 +632,13 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
           <tr><td class="spec">Complete pair<small>Namdaemun budget</small></td><td class="kr">₩50,000<small>US$37</small></td><td class="usd">US$120</td><td class="usd">US$100</td><td class="usd">US$55</td><td class="save">−60%</td></tr>
         </tbody>
       </table>
+      <div class="lockveil">
+        <div>
+          <div class="lv-t">🔒 The other 7 rows are in the Pass — with the local range, the caution line and US · EU · JP benchmarks.</div>
+          <span class="lv-s">1.60 · 1.67 · blue-light · photochromic · progressive · frames · complete-pair baskets</span>
+        </div>
+        <button class="btn primary" data-buy="pass" type="button">🔒 Unlock Full Pass · $15</button>
+      </div>
     </div>
     <p class="tnote">Lens per pair, Korean prices incl. VAT. Overseas prices are published retail lists converted at US$1 = ₩1,349.9 (Korea Exim Bank, 18 Dec 2026). Korean prices move — treat these as a benchmark to argue from at the counter, not a quote.</p>
   </div>
@@ -572,18 +727,19 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
 <section class="series" id="series">
   <div class="wrap">
     <div class="sec-head">
-      <p class="k">K-Series · independent travel passes</p>
+      <p class="k">Seoul Trip Pass Series · independent travel passes</p>
       <h2>Two Seoul errands. Two independent passes.</h2>
       <p><b>K-Skin Pass</b> was Vol. 01 — the Seoul skin-clinic price index, for the consultation desk. <b>K-Optic Pass</b> is Vol. 02 — the same format for the optical counter: prices, the hour, the Korean sheet, the exit. Each pass stands alone; neither recommends a shop, books anything or takes a commission.</p>
     </div>
     <div class="series-grid">
-      <div class="sp">
-        <div class="k">Vol. 01 · K-Series</div>
-        <div class="t">K-Skin Pass</div>
-        <div class="d">Seoul skin-clinic price index — 27 treatments, quote checker, counter cards, district maps.</div>
-      </div>
+      <a class="sp sp-link" href="https://jch1023.github.io/k-skin-pass/">
+        <div class="k">Vol. 01 · Seoul Trip Pass Series</div>
+        <div class="t">K-Skin Pass →</div>
+        <div class="d">Seoul skin-clinic price index — 27 treatments, quote checker, counter cards, district maps. Getting skin treatment on the same trip? Open the Vol. 01 landing.</div>
+        <span class="go">Visit K-Skin Pass →</span>
+      </a>
       <div class="sp this">
-        <div class="k">Vol. 02 · K-Series · this pass</div>
+        <div class="k">Vol. 02 · Seoul Trip Pass Series · this pass</div>
         <div class="t">K-Optic Pass</div>
         <div class="d">Seoul lens &amp; frame price index — 15 specs, quote autopsy, 1-hour checker, Korean order sheet, timing board, lens-envelope check, four districts.</div>
       </div>
@@ -734,7 +890,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
     <div class="foot-grid">
       <div>
         <h4>What this is</h4>
-        <p>An independent lens and frame price index, 1-hour checker, self-made Korean order sheet and district guide for visitors getting glasses in Seoul. Built from public Korean price lists, 2026 shop reports and receipts, and public US, EU and Japanese lens lists, checked in December 2026. Part of the K-Series, after K-Skin Pass.</p>
+        <p>An independent lens and frame price index, 1-hour checker, self-made Korean order sheet and district guide for visitors getting glasses in Seoul. Built from public Korean price lists, 2026 shop reports and receipts, and public US, EU and Japanese lens lists, checked in December 2026. Part of the <a href="https://jch1023.github.io/k-skin-pass/" style="color:var(--accent-ink);font-weight:600">Seoul Trip Pass Series</a>, after K-Skin Pass.</p>
       </div>
       <div>
         <h4>What it is not</h4>
@@ -907,6 +1063,74 @@ var CHECKOUT = {
   document.querySelectorAll('.wchips [data-wq]').forEach(function (b) {
     b.addEventListener('click', function () { quoteEl.value = b.getAttribute('data-wq'); render(); });
   });
+  render();
+})();
+
+/* ── Free preview: quote autopsy sampler (1.67 single vision · chain frame · blue-light) ── */
+(function () {
+  'use strict';
+  var BENCH = {
+    frame: { lo: 19000, mid: 49000, hi: 99000 },
+    lens:  { lo: 35000, mid: 75000, hi: 140000 }
+  };
+  var FX = 1349.9;
+  var elF = document.getElementById('pvFrame'), elL = document.getElementById('pvLens'), elE = document.getElementById('pvExtra');
+  var out = document.getElementById('pvAuRes'), reset = document.getElementById('pvReset');
+  if (!elF || !elL || !elE || !out) { return; }
+  function num(v) { var n = parseInt(String(v).replace(/[^0-9]/g, ''), 10); return isNaN(n) ? 0 : n; }
+  function krw(n) { return '₩' + Math.round(n).toLocaleString('en-US'); }
+  function usd(n) { return 'US$' + Math.round(n / FX).toLocaleString('en-US'); }
+  function line(label, charged, b) {
+    var stat, note;
+    if (charged > b.hi) { stat = '<span class="stat over">over</span>'; note = 'Above the top of the Korean range (' + krw(b.lo) + '–' + krw(b.hi) + ').'; }
+    else if (charged > b.mid * 1.25) { stat = '<span class="stat high">above mid</span>'; note = 'Korean median ' + krw(b.mid) + ' · range ' + krw(b.lo) + '–' + krw(b.hi) + '.'; }
+    else if (charged < b.lo * 0.75) { stat = '<span class="stat high">check</span>'; note = 'Below the Korean range (' + krw(b.lo) + '–' + krw(b.hi) + ') — check the brand and the index.'; }
+    else { stat = '<span class="stat ok">inside range</span>'; note = 'Korean median ' + krw(b.mid) + ' · range ' + krw(b.lo) + '–' + krw(b.hi) + '.'; }
+    return '<div class="pv-au-line"><span>' + label + '</span><span class="amt"><b>' + krw(charged) + '</b>' + stat + '</span><span class="note">' + note + '</span></div>';
+  }
+  function render() {
+    var f = num(elF.value), l = num(elL.value), e = num(elE.value);
+    var total = f + l + e;
+    var mid = BENCH.frame.mid + BENCH.lens.mid; /* 124,000 — blue-light should be ₩0 */
+    var diff = total - mid;
+    var pct = Math.round(Math.abs(diff) / mid * 100);
+    var cls, verdict;
+    if (total < mid * 0.75) { cls = 'cheap'; verdict = 'Below the median — check what is missing (brand, index, coating).'; }
+    else if (total <= mid * 1.15) { cls = 'fair'; verdict = 'Fair build-up — nothing padded.'; }
+    else if (total <= mid * 1.45) { cls = 'padded'; verdict = 'A bit padded — ' + krw(diff) + ' above the Korean median.'; }
+    else { cls = 'over'; verdict = 'Overpriced — ' + krw(diff) + ' above the Korean median. Negotiate or walk.'; }
+    var extraHTML = e > 0
+      ? '<div class="pv-au-line"><span>Extra · blue-light add-on</span><span class="amt"><b>' + krw(e) + '</b><span class="stat over">over</span></span><span class="note">Should be ₩0 · included — Korean single-vision lens lists already include blue-light (Davich from ₩9,900).</span></div>'
+      : '<div class="pv-au-line"><span>Extra · blue-light add-on</span><span class="amt"><b>₩0</b><span class="stat ok">none</span></span><span class="note">No duplicate add-on on the bill.</span></div>';
+    var target = '';
+    if (total > mid * 1.15) {
+      var removable = (l > BENCH.lens.mid ? l - BENCH.lens.mid : 0) + (f > BENCH.frame.mid ? f - BENCH.frame.mid : 0) + e;
+      var targetAmt = Math.max(0, total - removable);
+      target = '<div class="pv-au-target">Target after removing the padding: <b>' + krw(targetAmt) + '</b> (removable ' + krw(removable) + ')<br><span style="color:var(--ink-2)">프레임 ₩' + f.toLocaleString('en-US') + ', 렌즈 ₩' + l.toLocaleString('en-US') + ', 추가 ₩' + e.toLocaleString('en-US') + '로 나눠서 영수증에 적어 주세요. 총액은 ₩' + total.toLocaleString('en-US') + '이 맞나요?</span></div>';
+    }
+    var flag;
+    if (e > 0) { flag = '<div class="pv-au-flag">Blue-light is charged again. Most Korean single-vision lists already include it (Davich from ₩9,900) — ask for it to be taken off the bill.</div>'; }
+    else if (cls === 'fair') { flag = '<div class="pv-au-flag info">No removable padding found.</div>'; }
+    else { flag = ''; }
+    var diffTxt = Math.abs(diff) < 1 ? 'At the Korean median' : ((diff > 0 ? krw(diff) + ' above' : krw(-diff) + ' below') + ' the Korean median (' + krw(mid) + ', ' + (diff > 0 ? '+' : '−') + pct + '%)');
+    out.className = 'pv-au-res ' + cls;
+    out.innerHTML =
+      '<div class="pv-au-k">Quote autopsy · free sample</div>' +
+      '<div class="pv-au-t">' + verdict + '</div>' +
+      '<div class="pv-au-s">Quoted total <b>' + krw(total) + '</b> (' + usd(total) + ') — ' + diffTxt + '.</div>' +
+      '<div class="pv-au-lines">' +
+        line('Frame · chain tier', f, BENCH.frame) +
+        line('Lens · 1.67 single vision', l, BENCH.lens) +
+        extraHTML +
+        '<div class="pv-au-line total"><span>Quoted total</span><span class="amt"><b>' + krw(total) + '</b></span></div>' +
+      '</div>' + target + flag;
+  }
+  [elF, elL, elE].forEach(function (el) {
+    el.addEventListener('input', function () { el.value = el.value.replace(/[^0-9]/g, ''); render(); });
+  });
+  if (reset) {
+    reset.addEventListener('click', function () { elF.value = '39000'; elL.value = '90000'; elE.value = '20000'; render(); });
+  }
   render();
 })();
 </script>
