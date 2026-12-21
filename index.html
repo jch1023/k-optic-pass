@@ -1134,5 +1134,32 @@ var CHECKOUT = {
   render();
 })();
 </script>
+<script>
+(function () {
+  if (navigator.webdriver) return;
+  var kst = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+  function hit(ev) {
+    try {
+      var sk = 'stp_optic_' + ev + '_' + kst;
+      if (sessionStorage.getItem(sk)) return;
+      sessionStorage.setItem(sk, '1');
+      fetch('https://countapi.mileshilliard.com/api/v1/hit/stp-jch1023-optic-' + ev + '-' + kst, { mode: 'cors', keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+  hit('visit');
+  document.querySelectorAll('[data-buy]').forEach(function (el) {
+    el.addEventListener('click', function () { hit('cta'); });
+  });
+  var mGo = document.getElementById('mGo');
+  if (mGo) mGo.addEventListener('click', function () { hit('checkout'); });
+  document.querySelectorAll('#wQuote, #wSpec, .wchips button, [id^="qa"] input, [id^="qa"] button').forEach(function (el) {
+    el.addEventListener('click', function () { hit('preview'); });
+    el.addEventListener('change', function () { hit('preview'); });
+  });
+  document.querySelectorAll('a[href*="k-skin-pass"]').forEach(function (el) {
+    el.addEventListener('click', function () { hit('cross'); });
+  });
+})();
+</script>
 </body>
 </html>
